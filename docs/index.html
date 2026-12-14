@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RiskWindow — 什么时候不要开仓</title>
+<meta name="description" content="Know when NOT to trade. US market event no-trade windows in Kuala Lumpur / UTC+8 time, with FTMO restricted-news windows.">
+<style>
+  :root{
+    --bg:#f6f7f9; --card:#ffffff; --text:#17202b; --muted:#66727f;
+    --border:#e4e8ee; --red:#d92d20; --red-bg:#fef3f2;
+    --amber:#b54708; --amber-bg:#fffaeb; --green:#067647; --green-bg:#ecfdf3;
+    --accent:#175cd3;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--text);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+    line-height:1.55}
+  main{max-width:760px;margin:0 auto;padding:28px 18px 56px}
+  header h1{font-size:30px;margin:0;letter-spacing:-.5px}
+  header p{color:var(--muted);margin:6px 0 0}
+  .status{margin:22px 0;padding:20px;border-radius:16px;background:var(--card);
+    border:1px solid var(--border)}
+  .status .level{font-size:22px;font-weight:700}
+  .status.clear .level{color:var(--green)}
+  .status.avoid{background:var(--amber-bg)} .status.avoid .level{color:var(--amber)}
+  .status.ftmo{background:var(--red-bg)} .status.ftmo .level{color:var(--red)}
+  .countdown{font-size:40px;font-weight:800;letter-spacing:-1px;margin:6px 0;
+    font-variant-numeric:tabular-nums}
+  .muted{color:var(--muted)} .small{font-size:13px}
+  .controls{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:18px 0}
+  select,button,a.btn{font:inherit;font-size:14px;padding:8px 12px;border-radius:10px;
+    border:1px solid var(--border);background:var(--card);color:var(--text);
+    text-decoration:none;cursor:pointer}
+  a.btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+  h2{font-size:17px;margin:30px 0 10px}
+  .day{color:var(--muted);font-size:13px;font-weight:600;margin:18px 0 8px}
+  .event{background:var(--card);border:1px solid var(--border);border-radius:14px;
+    padding:14px 16px;margin-bottom:10px}
+  .event .top{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+  .event .name{font-weight:700}
+  .event .time{font-variant-numeric:tabular-nums;font-weight:600}
+  .stars{color:#dc6803;letter-spacing:1px}
+  .tag{display:inline-block;font-size:12px;font-weight:700;padding:1px 8px;
+    border-radius:999px;margin-left:6px;vertical-align:1px}
+  .tag.ftmo{background:var(--red-bg);color:var(--red)}
+  .tag.avoid{background:var(--amber-bg);color:var(--amber)}
+  .guide{color:var(--muted);font-size:14px;margin-top:6px}
+  footer{margin-top:36px;color:var(--muted);font-size:13px}
+  footer a{color:var(--accent)}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>RiskWindow</h1>
+    <p>什么时候<b>不要</b>开仓 · Know when NOT to trade.<br>
+    美国大事件的别开仓窗口，全部换算成你的时区。</p>
+  </header>
+
+  <section id="status" class="status clear" aria-live="polite">
+    <div class="level" id="status-level">加载中…</div>
+    <div class="countdown" id="countdown">--:--:--</div>
+    <div id="status-detail" class="muted"></div>
+  </section>
+
+  <div class="controls">
+    <label class="small muted" for="tz">时区</label>
+    <select id="tz">
+      <option value="Asia/Kuala_Lumpur" selected>吉隆坡 (UTC+8)</option>
+      <option value="Asia/Singapore">新加坡 (UTC+8)</option>
+      <option value="Asia/Hong_Kong">香港 (UTC+8)</option>
+      <option value="Asia/Taipei">台北 (UTC+8)</option>
+      <option value="Asia/Shanghai">上海 (UTC+8)</option>
+      <option value="Asia/Tokyo">东京 (UTC+9)</option>
+      <option value="Australia/Sydney">悉尼</option>
+      <option value="local">我的本地时区</option>
+    </select>
+    <a class="btn primary" href="riskwindow.ics">订阅日历 (.ics)</a>
+    <a class="btn" href="events.json">JSON 数据</a>
+  </div>
+
+  <h2>接下来 14 天</h2>
+  <div id="events"><p class="muted">加载中…</p></div>
+
+  <footer>
+    <p>数据来源：BLS、BEA、Census Bureau、Federal Reserve 官方日程。
+    事件时间可能被机构更改，交易前请以官方页面为准。</p>
+    <p>FTMO 受限窗口（±2 分钟）只标官方受限名单上的事件：利率决议、非农、
+    GDP 初值、FOMC 纪要、CPI。PPI、零售销售、PCE、JOLTS 不在名单上。
+    本工具与 FTMO 无关，也不是投资建议。</p>
+    <p><a href="https://github.com/jonathanokz96-creator/riskwindow">GitHub 开源仓库</a></p>
+  </footer>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

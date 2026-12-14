@@ -1,0 +1,482 @@
+{
+  "version": "0.1.0",
+  "updated": "2026-12-15",
+  "timezone": "America/New_York",
+  "note": "Curated from official agency schedules (BLS, BEA, Census, Federal Reserve). All times Eastern Time. Verify against the agency page on the day; agencies can reschedule.",
+  "sources": [
+    {
+      "name": "BLS release schedule",
+      "url": "https://www.bls.gov/schedule/news_release/"
+    },
+    {
+      "name": "BEA release schedule",
+      "url": "https://www.bea.gov/news/schedule"
+    },
+    {
+      "name": "Census retail trade schedule",
+      "url": "https://www.census.gov/retail/index.html"
+    },
+    {
+      "name": "Federal Reserve FOMC calendars",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+    }
+  ],
+  "events": [
+    {
+      "date": "2026-12-15",
+      "time_et": "08:30",
+      "type": "ppi",
+      "period": "Nov 2026"
+    },
+    {
+      "date": "2026-12-16",
+      "time_et": "08:30",
+      "type": "retail_sales",
+      "period": "Nov 2026"
+    },
+    {
+      "date": "2026-12-23",
+      "time_et": "08:30",
+      "type": "gdp_third",
+      "period": "Q3 2026"
+    },
+    {
+      "date": "2026-12-23",
+      "time_et": "08:30",
+      "type": "pce",
+      "period": "Nov 2026"
+    },
+    {
+      "date": "2026-12-30",
+      "time_et": "14:00",
+      "type": "fomc_minutes",
+      "period": "8-9 Dec 2026 meeting"
+    },
+    {
+      "date": "2027-01-05",
+      "time_et": "10:00",
+      "type": "jolts",
+      "period": "Nov 2026"
+    },
+    {
+      "date": "2027-01-08",
+      "time_et": "08:30",
+      "type": "nfp",
+      "period": ""
+    },
+    {
+      "date": "2027-01-13",
+      "time_et": "08:30",
+      "type": "cpi",
+      "period": ""
+    },
+    {
+      "date": "2027-01-14",
+      "time_et": "08:30",
+      "type": "ppi",
+      "period": ""
+    },
+    {
+      "date": "2027-01-15",
+      "time_et": "08:30",
+      "type": "retail_sales",
+      "period": ""
+    },
+    {
+      "date": "2027-01-27",
+      "time_et": "14:00",
+      "type": "fomc_decision",
+      "period": ""
+    },
+    {
+      "date": "2027-01-28",
+      "time_et": "08:30",
+      "type": "gdp_advance",
+      "period": ""
+    },
+    {
+      "date": "2027-01-28",
+      "time_et": "08:30",
+      "type": "pce",
+      "period": ""
+    },
+    {
+      "date": "2027-02-02",
+      "time_et": "10:00",
+      "type": "jolts",
+      "period": "Dec 2026"
+    },
+    {
+      "date": "2027-02-05",
+      "time_et": "08:30",
+      "type": "nfp",
+      "period": ""
+    },
+    {
+      "date": "2027-02-11",
+      "time_et": "08:30",
+      "type": "cpi",
+      "period": ""
+    },
+    {
+      "date": "2027-02-12",
+      "time_et": "08:30",
+      "type": "ppi",
+      "period": ""
+    },
+    {
+      "date": "2027-02-17",
+      "time_et": "08:30",
+      "type": "retail_sales",
+      "period": ""
+    },
+    {
+      "date": "2027-02-17",
+      "time_et": "14:00",
+      "type": "fomc_minutes",
+      "period": ""
+    },
+    {
+      "date": "2027-02-25",
+      "time_et": "08:30",
+      "type": "pce",
+      "period": ""
+    },
+    {
+      "date": "2027-03-05",
+      "time_et": "08:30",
+      "type": "nfp",
+      "period": ""
+    },
+    {
+      "date": "2027-03-10",
+      "time_et": "08:30",
+      "type": "cpi",
+      "period": ""
+    },
+    {
+      "date": "2027-03-12",
+      "time_et": "08:30",
+      "type": "ppi",
+      "period": ""
+    },
+    {
+      "date": "2027-03-16",
+      "time_et": "08:30",
+      "type": "retail_sales",
+      "period": ""
+    },
+    {
+      "date": "2027-03-17",
+      "time_et": "14:00",
+      "type": "fomc_decision",
+      "period": ""
+    },
+    {
+      "date": "2027-03-31",
+      "time_et": "08:30",
+      "type": "pce",
+      "period": ""
+    },
+    {
+      "date": "2027-04-02",
+      "time_et": "08:30",
+      "type": "nfp",
+      "period": ""
+    },
+    {
+      "date": "2027-04-07",
+      "time_et": "14:00",
+      "type": "fomc_minutes",
+      "period": ""
+    },
+    {
+      "date": "2027-04-13",
+      "time_et": "08:30",
+      "type": "cpi",
+      "period": ""
+    },
+    {
+      "date": "2027-04-14",
+      "time_et": "08:30",
+      "type": "ppi",
+      "period": ""
+    },
+    {
+      "date": "2027-04-28",
+      "time_et": "14:00",
+      "type": "fomc_decision",
+      "period": ""
+    },
+    {
+      "date": "2027-04-29",
+      "time_et": "08:30",
+      "type": "gdp_advance",
+      "period": ""
+    },
+    {
+      "date": "2027-04-29",
+      "time_et": "08:30",
+      "type": "pce",
+      "period": ""
+    },
+    {
+      "date": "2027-05-07",
+      "time_et": "08:30",
+      "type": "nfp",
+      "period": ""
+    },
+    {
+      "date": "2027-05-12",
+      "time_et": "08:30",
+      "type": "cpi",
+      "period": ""
+    },
+    {
+      "date": "2027-05-13",
+      "time_et": "08:30",
+      "type": "ppi",
+      "period": ""
+    },
+    {
+      "date": "2027-05-19",
+      "time_et": "14:00",
+      "type": "fomc_minutes",
+      "period": ""
+    },
+    {
+      "date": "2027-05-27",
+      "time_et": "08:30",
+      "type": "pce",
+      "period": ""
+    },
+    {
+      "date": "2027-06-04",
+      "time_et": "08:30",
+      "type": "nfp",
+      "period": ""
+    },
+    {
+      "date": "2027-06-09",
+      "time_et": "14:00",
+      "type": "fomc_decision",
+      "period": ""
+    },
+    {
+      "date": "2027-06-10",
+      "time_et": "08:30",
+      "type": "cpi",
+      "period": ""
+    },
+    {
+      "date": "2027-06-11",
+      "time_et": "08:30",
+      "type": "ppi",
+      "period": ""
+    },
+    {
+      "date": "2027-06-25",
+      "time_et": "08:30",
+      "type": "pce",
+      "period": ""
+    },
+    {
+      "date": "2027-06-30",
+      "time_et": "14:00",
+      "type": "fomc_minutes",
+      "period": ""
+    },
+    {
+      "date": "2027-07-02",
+      "time_et": "08:30",
+      "type": "nfp",
+      "period": ""
+    },
+    {
+      "date": "2027-07-14",
+      "time_et": "08:30",
+      "type": "cpi",
+      "period": ""
+    },
+    {
+      "date": "2027-07-15",
+      "time_et": "08:30",
+      "type": "ppi",
+      "period": ""
+    },
+    {
+      "date": "2027-07-28",
+      "time_et": "14:00",
+      "type": "fomc_decision",
+      "period": ""
+    },
+    {
+      "date": "2027-07-29",
+      "time_et": "08:30",
+      "type": "gdp_advance",
+      "period": ""
+    },
+    {
+      "date": "2027-07-29",
+      "time_et": "08:30",
+      "type": "pce",
+      "period": ""
+    },
+    {
+      "date": "2027-08-06",
+      "time_et": "08:30",
+      "type": "nfp",
+      "period": ""
+    },
+    {
+      "date": "2027-08-10",
+      "time_et": "08:30",
+      "type": "ppi",
+      "period": ""
+    },
+    {
+      "date": "2027-08-11",
+      "time_et": "08:30",
+      "type": "cpi",
+      "period": ""
+    },
+    {
+      "date": "2027-08-18",
+      "time_et": "14:00",
+      "type": "fomc_minutes",
+      "period": ""
+    },
+    {
+      "date": "2027-08-25",
+      "time_et": "08:30",
+      "type": "pce",
+      "period": ""
+    },
+    {
+      "date": "2027-09-03",
+      "time_et": "08:30",
+      "type": "nfp",
+      "period": ""
+    },
+    {
+      "date": "2027-09-10",
+      "time_et": "08:30",
+      "type": "ppi",
+      "period": ""
+    },
+    {
+      "date": "2027-09-14",
+      "time_et": "08:30",
+      "type": "cpi",
+      "period": ""
+    },
+    {
+      "date": "2027-09-15",
+      "time_et": "14:00",
+      "type": "fomc_decision",
+      "period": ""
+    },
+    {
+      "date": "2027-09-30",
+      "time_et": "08:30",
+      "type": "pce",
+      "period": ""
+    },
+    {
+      "date": "2027-10-06",
+      "time_et": "14:00",
+      "type": "fomc_minutes",
+      "period": ""
+    },
+    {
+      "date": "2027-10-08",
+      "time_et": "08:30",
+      "type": "nfp",
+      "period": ""
+    },
+    {
+      "date": "2027-10-14",
+      "time_et": "08:30",
+      "type": "cpi",
+      "period": ""
+    },
+    {
+      "date": "2027-10-15",
+      "time_et": "08:30",
+      "type": "ppi",
+      "period": ""
+    },
+    {
+      "date": "2027-10-28",
+      "time_et": "08:30",
+      "type": "gdp_advance",
+      "period": ""
+    },
+    {
+      "date": "2027-10-28",
+      "time_et": "08:30",
+      "type": "pce",
+      "period": ""
+    },
+    {
+      "date": "2027-11-05",
+      "time_et": "08:30",
+      "type": "nfp",
+      "period": ""
+    },
+    {
+      "date": "2027-11-10",
+      "time_et": "08:30",
+      "type": "cpi",
+      "period": ""
+    },
+    {
+      "date": "2027-11-12",
+      "time_et": "08:30",
+      "type": "ppi",
+      "period": ""
+    },
+    {
+      "date": "2027-11-17",
+      "time_et": "14:00",
+      "type": "fomc_decision",
+      "period": ""
+    },
+    {
+      "date": "2027-11-24",
+      "time_et": "08:30",
+      "type": "pce",
+      "period": ""
+    },
+    {
+      "date": "2027-12-03",
+      "time_et": "08:30",
+      "type": "nfp",
+      "period": ""
+    },
+    {
+      "date": "2027-12-08",
+      "time_et": "14:00",
+      "type": "fomc_minutes",
+      "period": ""
+    },
+    {
+      "date": "2027-12-10",
+      "time_et": "08:30",
+      "type": "cpi",
+      "period": ""
+    },
+    {
+      "date": "2027-12-15",
+      "time_et": "08:30",
+      "type": "ppi",
+      "period": ""
+    },
+    {
+      "date": "2027-12-22",
+      "time_et": "08:30",
+      "type": "pce",
+      "period": ""
+    }
+  ]
+}
